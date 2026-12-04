@@ -9,9 +9,9 @@ function App() {
   const [message, setMessage] = useState('Connecting to API...')
 
   useEffect(() => {
-    fetch('http://localhost:5000/api/test')
+    fetch('http://localhost:5000/api/db-test')
       .then(response => response.json())
-      .then(data => setMessage(data.message))
+      .then(data => setMessage(`${data.message} — ${data.time}`))
       .catch(error => {
         console.error(error)
         setMessage('Could not connect to API')
