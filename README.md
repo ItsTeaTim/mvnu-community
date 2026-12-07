@@ -157,6 +157,26 @@ The following features are planned for future development:
 - Content reporting and moderation
 - Administrative tools
 
+## Troubleshooting
+
+### Windows PowerShell Execution Policy Error
+
+If PowerShell displays an error stating that running scripts is disabled on the system, use `npm.cmd` instead of `npm`.
+
+For installing dependencies:
+
+```powershell
+npm.cmd install
+```
+
+For starting the frontend:
+
+```powershell
+npm.cmd run dev
+```
+
+This allows the application to run without modifying the system's PowerShell execution policy.
+
 ## Developer
 
 Tim Burrows
